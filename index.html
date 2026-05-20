@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Una guía interactiva premium sobre los principios fundamentales de la Inteligencia Artificial y su impacto revolucionario en el desarrollo de software.">
+  <title>IA & Código: Principios Básicos y Aplicaciones de la IA en Programación</title>
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+  <!-- Lucide Icons CDN -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+
+  <!-- Background Glows -->
+  <div class="glow-bg glow-1"></div>
+  <div class="glow-bg glow-2"></div>
+
+  <!-- Header / Navigation -->
+  <header class="main-header">
+    <div class="header-container">
+      <a href="#" class="logo" id="header-logo">
+        <i data-lucide="cpu" class="logo-icon"></i>
+        <span>IA<span class="gradient-text">&nbsp;&amp;&nbsp;</span>Código</span>
+      </a>
+      
+      <nav class="nav-menu" id="nav-menu">
+        <a href="#inicio" class="nav-link active">Inicio</a>
+        <a href="#principios" class="nav-link">Principios IA</a>
+        <a href="#aplicaciones" class="nav-link">IA en Programación</a>
+        <a href="#simulador" class="nav-link highlight">Simulador Copilot</a>
+      </nav>
+
+      <div class="header-actions">
+        <button id="theme-toggle" class="theme-btn" aria-label="Cambiar tema">
+          <i data-lucide="moon" class="icon-moon"></i>
+          <i data-lucide="sun" class="icon-sun"></i>
+        </button>
+        <button class="mobile-menu-toggle" id="menu-toggle" aria-label="Abrir menú">
+          <i data-lucide="menu" class="icon-menu"></i>
+          <i data-lucide="x" class="icon-close"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section id="inicio" class="hero-section">
+      <div class="hero-content">
+        <span class="badge"><i data-lucide="sparkles"></i> El futuro es hoy</span>
+        <h1 class="hero-title">El Futuro del Software: <br><span class="gradient-text">IA &amp; Programación</span></h1>
+        <p class="hero-subtitle">Descubre los pilares de la Inteligencia Artificial y domina cómo los asistentes de código autónomos están transformando la ingeniería de software moderna.</p>
+        <div class="hero-ctas">
+          <a href="#simulador" class="btn btn-primary">
+            <span>Probar Copilot</span>
+            <i data-lucide="arrow-right"></i>
+          </a>
+          <a href="#principios" class="btn btn-secondary">
+            <span>Aprender Conceptos</span>
+          </a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="visual-container">
+          <canvas id="neural-canvas"></canvas>
+          <div class="floating-card c-1">
+            <i data-lucide="code" class="icon-indigo"></i>
+            <div>
+              <h4>Generación Autónoma</h4>
+              <p>Código limpio en segundos</p>
+            </div>
+          </div>
+          <div class="floating-card c-2">
+            <i data-lucide="brain-circuit" class="icon-pink"></i>
+            <div>
+              <h4>Deep Learning</h4>
+              <p>Modelos de miles de millones de params</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Core Principles Section -->
+    <section id="principios" class="section principles-section">
+      <div class="section-header">
+        <span class="section-tag">Fundamentos</span>
+        <h2 class="section-title">Principios Básicos de la IA</h2>
+        <p class="section-subtitle">Para entender cómo una máquina escribe código, primero debemos comprender cómo "piensa". Estos son los pilares fundamentales.</p>
+      </div>
+
+      <div class="principles-grid">
+        <!-- Card 1: Machine Learning -->
+        <div class="concept-card" data-concept="ml">
+          <div class="card-glow"></div>
+          <div class="card-icon-wrapper ml-icon">
+            <i data-lucide="database"></i>
+          </div>
+          <h3 class="card-title">Machine Learning <span class="card-subtitle">Aprendizaje Automático</span></h3>
+          <p class="card-description">Algoritmos que analizan patrones en grandes cantidades de datos para aprender a tomar decisiones sin estar explícitamente programados para ello.</p>
+          <button class="expand-btn">Saber más <i data-lucide="chevron-down"></i></button>
+          <div class="expanded-content">
+            <div class="content-divider"></div>
+            <p><strong>¿Cómo funciona?</strong> Utiliza estadísticas y datos históricos. El algoritmo optimiza una función matemática para minimizar errores.</p>
+            <p><strong>Ejemplo práctico:</strong> Un filtro de spam que aprende qué correos son basura basándose en los que has marcado previamente.</p>
+          </div>
+        </div>
+
+        <!-- Card 2: Deep Learning -->
+        <div class="concept-card" data-concept="dl">
+          <div class="card-glow"></div>
+          <div class="card-icon-wrapper dl-icon">
+            <i data-lucide="git-branch"></i>
+          </div>
+          <h3 class="card-title">Deep Learning <span class="card-subtitle">Aprendizaje Profundo</span></h3>
+          <p class="card-description">Una subcategoría de ML inspirada en la estructura del cerebro humano. Utiliza múltiples capas de redes neuronales artificiales para procesar datos complejos.</p>
+          <button class="expand-btn">Saber más <i data-lucide="chevron-down"></i></button>
+          <div class="expanded-content">
+            <div class="content-divider"></div>
+            <p><strong>¿Cómo funciona?</strong> La información viaja a través de capas jerárquicas; cada capa extrae características más complejas que la anterior (de bordes visuales a rostros enteros).</p>
+            <p><strong>Ejemplo práctico:</strong> Reconocimiento facial en teléfonos y conducción autónoma en vehículos eléctricos.</p>
+          </div>
+        </div>
+
+        <!-- Card 3: NLP -->
+        <div class="concept-card" data-concept="nlp">
+          <div class="card-glow"></div>
+          <div class="card-icon-wrapper nlp-icon">
+            <i data-lucide="message-square"></i>
+          </div>
+          <h3 class="card-title">NLP <span class="card-subtitle">Procesamiento de Lenguaje</span></h3>
+          <p class="card-description">La disciplina de la IA enfocada en hacer que las máquinas entiendan, interpreten, manipulen y respondan al lenguaje humano y al código de programación.</p>
+          <button class="expand-btn">Saber más <i data-lucide="chevron-down"></i></button>
+          <div class="expanded-content">
+            <div class="content-divider"></div>
+            <p><strong>¿Cómo funciona?</strong> Convierte palabras en vectores matemáticos (embeddings) que capturan la semántica y relaciones sintácticas de las frases.</p>
+            <p><strong>Ejemplo práctico:</strong> Traductores automáticos, análisis de sentimientos y la traducción directa de lenguaje humano a instrucciones de programación.</p>
+          </div>
+        </div>
+
+        <!-- Card 4: LLMs -->
+        <div class="concept-card" data-concept="llm">
+          <div class="card-glow"></div>
+          <div class="card-icon-wrapper llm-icon">
+            <i data-lucide="network"></i>
+          </div>
+          <h3 class="card-title">LLMs <span class="card-subtitle">Grandes Modelos de Lenguaje</span></h3>
+          <p class="card-description">Redes gigantes basadas en la arquitectura Transformer, entrenadas con casi todo el texto y código público de internet para predecir la siguiente palabra.</p>
+          <button class="expand-btn">Saber más <i data-lucide="chevron-down"></i></button>
+          <div class="expanded-content">
+            <div class="content-divider"></div>
+            <p><strong>¿Cómo funciona?</strong> Utilizan mecanismos de "Atención" para relacionar palabras que están muy distantes en un texto, comprendiendo el contexto de un archivo de código entero.</p>
+            <p><strong>Ejemplo práctico:</strong> GPT-4, Claude, Gemini, que alimentan los asistentes modernos de chat y codificación.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- AI in Programming Section -->
+    <section id="aplicaciones" class="section applications-section">
+      <div class="section-header">
+        <span class="section-tag">Revolución Dev</span>
+        <h2 class="section-title">La IA aplicada a la Programación</h2>
+        <p class="section-subtitle">¿Cómo ayudan exactamente estas tecnologías en el día a día de un desarrollador? Analicemos los superpoderes que nos otorga la IA.</p>
+      </div>
+
+      <div class="app-tabs-container">
+        <div class="tabs-list">
+          <button class="tab-trigger active" data-tab="autocomplete">
+            <i data-lucide="wand-2"></i> Autocompletado
+          </button>
+          <button class="tab-trigger" data-tab="generation">
+            <i data-lucide="file-code-2"></i> Generación Completa
+          </button>
+          <button class="tab-trigger" data-tab="refactor">
+            <i data-lucide="refresh-cw"></i> Refactorización
+          </button>
+          <button class="tab-trigger" data-tab="debug">
+            <i data-lucide="bug"></i> Depuración
+          </button>
+        </div>
+
+        <div class="tabs-content">
+          <!-- Tab 1: Autocompletado -->
+          <div class="tab-panel active" id="tab-autocomplete">
+            <div class="panel-layout">
+              <div class="panel-text">
+                <h3>Autocompletado de Código Ultra Rápido</h3>
+                <p class="panel-p">Basándose en los comentarios que has escrito y el nombre de tus variables, la IA predice las siguientes líneas antes de que presiones una sola tecla.</p>
+                <ul class="panel-features">
+                  <li><i data-lucide="check-circle" class="feat-icon"></i> Ahorra hasta un 40% de pulsaciones de teclas cotidianas.</li>
+                  <li><i data-lucide="check-circle" class="feat-icon"></i> Respeta el estilo de codificación local de tu proyecto.</li>
+                  <li><i data-lucide="check-circle" class="feat-icon"></i> Excelente para completar plantillas de datos y tareas repetitivas.</li>
+                </ul>
+              </div>
+              <div class="panel-visual">
+                <div class="code-card">
+                  <div class="code-header">
+                    <span class="dot d1"></span><span class="dot d2"></span><span class="dot d3"></span>
+                    <span class="file-name">utils.js</span>
+                  </div>
+                  <pre class="code-body"><code><span class="token keyword">const</span> <span class="token function">calculateAge</span> <span class="token operator">=</span> <span class="token punctuation">(</span><span class="token parameter">birthYear</span><span class="token punctuation">)</span> <span class="token operator">=></span> <span class="token punctuation">{</span>
+  <span class="token keyword">const</span> currentYear <span class="token operator">=</span> <span class="token keyword">new</span> <span class="token class">Date</span><span class="token punctuation">(</span><span class="token punctuation">)</span><span class="token punctuation">.</span><span class="token function">getFullYear</span><span class="token punctuation">(</span><span class="token punctuation">)</span><span class="token punctuation">;</span>
+  <span class="token comment">// Sugerencia sugerida por la IA:</span>
+  <span class="token ghost-text">return currentYear - birthYear;</span>
+<span class="token punctuation">}</span></code></pre>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Tab 2: Generación Completa -->
+          <div class="tab-panel" id="tab-generation">
+            <div class="panel-layout">
+              <div class="panel-text">
+                <h3>Generación de Código a partir de Lenguaje Natural</h3>
+                <p class="panel-p">Puedes pedirle al modelo que construya funciones completas, configuraciones de bases de datos o servicios completos simplemente explicando qué necesitas en español o inglés.</p>
+                <ul class="panel-features">
+                  <li><i data-lucide="check-circle" class="feat-icon"></i> Escribe módulos robustos a partir de requisitos complejos.</li>
+                  <li><i data-lucide="check-circle" class="feat-icon"></i> Estructura Boilerplate de proyectos en segundos.</li>
+                  <li><i data-lucide="check-circle" class="feat-icon"></i> Te ayuda a programar en lenguajes o frameworks que no dominas.</li>
+                </ul>
+              </div>
+              <div class="panel-visual">
+                <div class="code-card">
+                  <div class="code-header">
+                    <span class="dot d1"></span><span class="dot d2"></span><span class="dot d3"></span>
+                    <span class="file-name">server.py</span>
+                  </div>
+                  <pre class="code-body"><code><span class="token comment"># Prompt: "Crear una API con FastAPI que reciba una lista de tareas"</span>
+<span class="token keyword">from</span> fastapi <span class="token keyword">import</span> FastAPI
+<span class="token keyword">from</span> pydantic <span class="token keyword">import</span> BaseModel
+
+app <span class="token operator">=</span> FastAPI()
+
+<span class="token keyword">class</span> <span class="token class">Todo</span>(BaseModel):
+    title: str
+    completed: bool <span class="token operator">=</span> <span class="token boolean">False</span>
+
+@app.post(<span class="token string">"/todos"</span>)
+<span class="token keyword">def</span> <span class="token function">create_todo</span>(todo: Todo):
+    <span class="token keyword">return</span> {<span class="token string">"status"</span>: <span class="token string">"created"</span>, <span class="token string">"todo"</span>: todo}</code></pre>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Tab 3: Refactor -->
+          <div class="tab-panel" id="tab-refactor">
+            <div class="panel-layout">
+              <div class="panel-text">
+                <h3>Refactorización y Optimización</h3>
+                <p class="panel-p">¿Tienes un código antiguo, confuso o ineficiente? La IA puede analizarlo, explicar los cuellos de botella y sugerir una versión más rápida, legible y optimizada en complejidad de tiempo (Notación Big O).</p>
+                <ul class="panel-features">
+                  <li><i data-lucide="check-circle" class="feat-icon"></i> Traduce código entre lenguajes (ej: de Java a TypeScript).</li>
+                  <li><i data-lucide="check-circle" class="feat-icon"></i> Reemplaza bucles anidados complejos por funciones funcionales de alto nivel.</li>
+                  <li><i data-lucide="check-circle" class="feat-icon"></i> Asegura el cumplimiento de patrones de diseño limpios (SOLID).</li>
+                </ul>
+              </div>
+              <div class="panel-visual">
+                <div class="code-card">
+                  <div class="code-header">
+                    <span class="dot d1"></span><span class="dot d2"></span><span class="dot d3"></span>
+                    <span class="file-name">refactor.js</span>
+                  </div>
+                  <pre class="code-body"><code><span class="token comment">// ANTES: Bucle tradicional ineficiente</span>
+<span class="token comment">// DESPUÉS: Declarativo y paralelizado:</span>
+<span class="token keyword">const</span> names <span class="token operator">=</span> users
+  <span class="token punctuation">.</span><span class="token function">filter</span><span class="token punctuation">(</span><span class="token parameter">u</span> <span class="token operator">=></span> u<span class="token punctuation">.</span>isActive<span class="token punctuation">)</span>
+  <span class="token punctuation">.</span><span class="token function">map</span><span class="token punctuation">(</span><span class="token parameter">u</span> <span class="token operator">=></span> u<span class="token punctuation">.</span>name<span class="token punctuation">)</span><span class="token punctuation">;</span></code></pre>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Tab 4: Debug -->
+          <div class="tab-panel" id="tab-debug">
+            <div class="panel-layout">
+              <div class="panel-text">
+                <h3>Depuración y Explicación de Errores</h3>
+                <p class="panel-p">Copiar y pegar un log de error incomprensible de tu terminal ya no es un dolor de cabeza. La IA diagnostica la raíz del problema y propone parches listos para aplicar.</p>
+                <ul class="panel-features">
+                  <li><i data-lucide="check-circle" class="feat-icon"></i> Analiza excepciones de consola complejas de un vistazo.</li>
+                  <li><i data-lucide="check-circle" class="feat-icon"></i> Detecta fugas de memoria y variables no definidas.</li>
+                  <li><i data-lucide="check-circle" class="feat-icon"></i> Diseña casos de prueba unitarios automáticos para evitar regresiones.</li>
+                </ul>
+              </div>
+              <div class="panel-visual">
+                <div class="code-card">
+                  <div class="code-header">
+                    <span class="dot d1"></span><span class="dot d2"></span><span class="dot d3"></span>
+                    <span class="file-name">error_diagnóstico.txt</span>
+                  </div>
+                  <pre class="code-body"><code><span class="token error-text">TypeError: Cannot read properties of undefined (reading 'map')</span>
+
+<span class="token comment">// Análisis de IA: El objeto 'response.data' es nulo porque la API falló.</span>
+<span class="token comment">// Solución propuesta: Usar encadenamiento opcional:</span>
+<span class="token keyword">const</span> items <span class="token operator">=</span> response<span class="token punctuation">.</span>data<span class="token operator">?.</span>items <span class="token operator">||</span> <span class="token punctuation">[</span><span class="token punctuation]</span><span class="token punctuation">;</span></code></pre>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Simulated AI Copilot Section -->
+    <section id="simulador" class="section simulator-section">
+      <div class="section-header">
+        <span class="section-tag-special">Interactúa en Vivo</span>
+        <h2 class="section-title">Simulador de Copiloto de Código por IA</h2>
+        <p class="section-subtitle">Experimenta en tiempo real cómo un modelo de lenguaje "piensa" y genera código para resolver problemas complejos a partir de un prompt.</p>
+      </div>
+
+      <div class="simulator-container">
+        <!-- Interactive Controls -->
+        <div class="simulator-controls">
+          <h3>1. Selecciona un Prompt de Ejemplo</h3>
+          <p class="controls-p">Elige una tarea para enviar a nuestro simulador de IA:</p>
+          
+          <div class="prompt-options">
+            <button class="prompt-btn active" data-scenario="api">
+              <span class="p-title">Crear Servidor REST en Express</span>
+              <span class="p-meta">JavaScript / Node.js</span>
+            </button>
+            <button class="prompt-btn" data-scenario="quicksort">
+              <span class="p-title">Algoritmo de Ordenamiento QuickSort</span>
+              <span class="p-meta">Python / Estructuras</span>
+            </button>
+            <button class="prompt-btn" data-scenario="db">
+              <span class="p-title">Consulta SQL de Ventas Acumuladas</span>
+              <span class="p-meta">SQL / PostgreSQL</span>
+            </button>
+          </div>
+
+          <div class="custom-prompt-wrapper">
+            <label for="custom-prompt-input">O escribe tu propio prompt:</label>
+            <div class="input-group">
+              <input type="text" id="custom-prompt-input" placeholder="Ej: Función para validar un correo electrónico..." maxlength="100">
+              <button id="send-custom-btn" class="btn btn-icon"><i data-lucide="send"></i></button>
+            </div>
+          </div>
+
+          <button id="start-simulation-btn" class="btn btn-primary btn-full">
+            <i data-lucide="play-circle"></i>
+            <span>Enviar a la IA</span>
+          </button>
+        </div>
+
+        <!-- Simulated Terminal and Screen -->
+        <div class="simulator-terminal">
+          <div class="terminal-header">
+            <div class="terminal-dots">
+              <span class="dot red"></span>
+              <span class="dot yellow"></span>
+              <span class="dot green"></span>
+            </div>
+            <div class="terminal-tab">
+              <i data-lucide="terminal"></i>
+              <span>AI-Copilot v2.4.1 (Active)</span>
+            </div>
+            <div class="terminal-lang-badge" id="terminal-lang">JS</div>
+          </div>
+
+          <div class="terminal-body">
+            <!-- Thought Process -->
+            <div class="thought-process-panel" id="thought-panel">
+              <div class="thought-header">
+                <i data-lucide="brain" class="pulse-icon"></i>
+                <span>Razonamiento del Asistente:</span>
+              </div>
+              <ul class="thought-steps" id="thought-steps">
+                <li class="step active"><span class="step-bullet">1</span>Esperando acción del usuario...</li>
+              </ul>
+            </div>
+
+            <!-- Code Output Display -->
+            <div class="terminal-screen">
+              <pre class="terminal-code" id="terminal-code">// Haz clic en "Enviar a la IA" para iniciar la simulación...</pre>
+            </div>
+          </div>
+
+          <div class="terminal-footer">
+            <span class="status-online"><span class="pulse-dot"></span> Listo para procesar</span>
+            <span id="char-counter">0 chars</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Explanatory Breakdown of Generated Code -->
+      <div class="code-explanation-card disabled" id="explanation-card">
+        <h3><i data-lucide="help-circle"></i> Explicación del Código Generado</h3>
+        <div class="explanation-grid" id="explanation-grid">
+          <div class="explanation-item">
+            <h4><span class="num-bullet">A</span>¿Qué hace?</h4>
+            <p id="exp-what">Selecciona un ejemplo y ejecuta la simulación para ver la explicación.</p>
+          </div>
+          <div class="explanation-item">
+            <h4><span class="num-bullet">B</span>Complejidad</h4>
+            <p id="exp-complexity">N/A</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-brand">
+        <i data-lucide="cpu" class="footer-brand-icon"></i>
+        <span>IA &amp; Código</span>
+      </div>
+      <p class="footer-tagline">Construyendo el futuro de la programación mediante el poder de la Inteligencia Artificial.</p>
+      <div class="footer-divider"></div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 IA &amp; Código. Creado con la skill global de diseño-web. Todos los derechos reservados.</p>
+        <div class="footer-links">
+          <a href="#inicio">Inicio</a>
+          <a href="#principios">Principios</a>
+          <a href="#aplicaciones">Aplicaciones</a>
+          <a href="#simulador">Simulador</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
